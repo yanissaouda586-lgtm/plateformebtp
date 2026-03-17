@@ -1,0 +1,16 @@
+{
+    "name": "Antigravity OS",
+    "short_name": "CGC_OS",
+    "description": "Système de supervision des opérations et intelligence tactique.",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#0a0c10",
+    "theme_color": "#0a0c10",
+    "icons": [
+        {
+            "src": "https://img.icons8.com/nolan/512/bot.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
